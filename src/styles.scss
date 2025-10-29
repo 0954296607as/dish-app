@@ -1,1 +1,8 @@
-/* You can add global styles to this file, and also import other style files */
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+body {
+  display: flex;
+  flex-direction: column;
+  height: 97vh;
+  justify-content: space-between;
+}
